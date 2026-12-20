@@ -1,5 +1,9 @@
 # xxskill — 小象AI产品Builder技能包
 
+
+
+> 所属品牌：[小象学院（xiaoxiangxueyuan.com）](https://xiaoxiangxueyuan.com) — 更多免费 AI Agent 实战课（WorkBuddy / 豆包工作 / Codex / 提示词）与工程实测文章可直达官网免费学习。
+
 > 用 AI Agent 把想法变成上线的产品。
 
 ---
